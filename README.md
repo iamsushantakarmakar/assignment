@@ -42,8 +42,8 @@ Calculate the distance between two geographical points using latitude and longit
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/yourusername/laravel-utility-project.git
-cd laravel-utility-project
+git clone https://github.com/iamsushantakarmakar/assignment.git
+cd assignment
 ```
 
 ### 2️⃣ Install Dependencies
